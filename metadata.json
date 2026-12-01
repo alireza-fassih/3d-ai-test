@@ -1,0 +1,6 @@
+{
+  "name": "Wardian",
+  "description": "Interactive 3D glass botanical terrarium with procedural flora, dynamic day/night solar lighting, and microclimate weather controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
